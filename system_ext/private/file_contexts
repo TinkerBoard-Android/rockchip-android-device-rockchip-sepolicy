@@ -8,3 +8,6 @@
 
 # All Rockchip configs
 /data/misc/cfg_rockchip(/.*)?                   u:object_r:rockchip_config_data_file:s0
+
+# Prebuild apps
+/(odm|vendor/odm)/bundled_(.*)(/.*)?            u:object_r:vendor_app_file:s0
