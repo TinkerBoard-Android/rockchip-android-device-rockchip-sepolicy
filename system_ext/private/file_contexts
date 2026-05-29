@@ -11,3 +11,6 @@
 
 # Prebuild apps
 /(odm|vendor/odm)/bundled_(.*)(/.*)?            u:object_r:vendor_app_file:s0
+
+# dtoverlay partition mount point
+/dtoverlay(/.*)?    u:object_r:rootfs:s0
